@@ -1,6 +1,6 @@
 package sprint;
 
-public class ArrayInitalizer {
+public class ArrayInitializer {
     public int[] fillArray(int max) {
         //Create an integer array of size max
         int[] numbers = new int[max];
