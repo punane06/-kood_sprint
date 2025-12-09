@@ -8,7 +8,7 @@ import java.util.Set;
 
 public class Transformer {
 
-    public int[] transform(int[] array) {
+    public static int[] transform(int[] array) {
         
         // Handle edge case (null or empty array)
         if (array == null || array.length == 0) {
