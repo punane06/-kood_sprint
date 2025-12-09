@@ -1,7 +1,6 @@
 package sprint;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 import java.util.Random;
 
@@ -65,7 +64,7 @@ public class NumberFilter {
             }
         }
         
-        Collections.sort(remaining, Collections.reverseOrder());
+        remaining.sort((a, b) -> b.compareTo(a));
         
         return remaining;
     }
