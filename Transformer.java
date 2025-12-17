@@ -14,7 +14,7 @@ public class Transformer {
         if (array == null || array.length == 0) {
             return new int[0];
         }
-        //Test
+        
         // --- STEP 1: REMOVE DUPLICATES ---
         // Use a Set for fast uniqueness check, then copy to a List for ordering.
         Set<Integer> uniqueSet = new HashSet<>();
